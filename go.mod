@@ -3,15 +3,15 @@ module code.cloudfoundry.org/dockerdriver
 go 1.27.3
 
 require (
-	code.cloudfoundry.org/cfhttp/v2 v2.106.0
-	code.cloudfoundry.org/clock v1.99.0
-	code.cloudfoundry.org/goshims v0.125.0
-	code.cloudfoundry.org/lager/v3 v3.98.0
-	code.cloudfoundry.org/tlsconfig v0.75.0
+	code.cloudfoundry.org/cfhttp/v2 v2.107.0
+	code.cloudfoundry.org/clock v1.100.0
+	code.cloudfoundry.org/goshims v0.126.0
+	code.cloudfoundry.org/lager/v3 v3.99.0
+	code.cloudfoundry.org/tlsconfig v0.76.0
 	github.com/google/uuid v1.6.0
 	github.com/maxbrunsfeld/counterfeiter/v6 v6.9.0
-	github.com/onsi/ginkgo/v2 v2.37.0
-	github.com/onsi/gomega v1.45.0
+	github.com/onsi/ginkgo/v2 v2.40.0
+	github.com/onsi/gomega v1.47.2
 	github.com/tedsuo/ifrit v0.0.0-20260908181113-dd353a7daa27
 	github.com/tedsuo/rata v1.0.0
 )
