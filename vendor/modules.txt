@@ -1,22 +1,22 @@
-# code.cloudfoundry.org/cfhttp/v2 v2.107.0
+# code.cloudfoundry.org/cfhttp/v2 v2.108.0
 ## explicit; go 1.26.7
 code.cloudfoundry.org/cfhttp/v2
 code.cloudfoundry.org/cfhttp/v2/handlers
-# code.cloudfoundry.org/clock v1.100.0
+# code.cloudfoundry.org/clock v1.101.0
 ## explicit; go 1.26.7
 code.cloudfoundry.org/clock
 code.cloudfoundry.org/clock/fakeclock
-# code.cloudfoundry.org/goshims v0.126.0
+# code.cloudfoundry.org/goshims v0.127.0
 ## explicit; go 1.26.7
 code.cloudfoundry.org/goshims/http_wrap
 code.cloudfoundry.org/goshims/http_wrap/http_fake
-# code.cloudfoundry.org/lager/v3 v3.99.0
+# code.cloudfoundry.org/lager/v3 v3.100.0
 ## explicit; go 1.26.7
 code.cloudfoundry.org/lager/v3
 code.cloudfoundry.org/lager/v3/internal/truncate
 code.cloudfoundry.org/lager/v3/lagerctx
 code.cloudfoundry.org/lager/v3/lagertest
-# code.cloudfoundry.org/tlsconfig v0.76.0
+# code.cloudfoundry.org/tlsconfig v0.77.0
 ## explicit; go 1.27.3
 code.cloudfoundry.org/tlsconfig
 # github.com/Masterminds/semver/v3 v3.5.0
@@ -41,7 +41,7 @@ github.com/google/go-cmp/cmp/internal/diff
 github.com/google/go-cmp/cmp/internal/flags
 github.com/google/go-cmp/cmp/internal/function
 github.com/google/go-cmp/cmp/internal/value
-# github.com/google/pprof v0.0.0-20261213200306-ca7c90aa472b
+# github.com/google/pprof v0.0.0-20261228195408-5a52a5d4ca5e
 ## explicit; go 1.26.0
 github.com/google/pprof/profile
 # github.com/google/uuid v1.6.0
@@ -57,7 +57,7 @@ github.com/maxbrunsfeld/counterfeiter/v6/generator
 ## explicit; go 1.13
 # github.com/onsi/ginkgo v1.16.5
 ## explicit; go 1.16
-# github.com/onsi/ginkgo/v2 v2.40.0
+# github.com/onsi/ginkgo/v2 v2.41.0
 ## explicit; go 1.26.7
 github.com/onsi/ginkgo/v2
 github.com/onsi/ginkgo/v2/config
@@ -85,7 +85,7 @@ github.com/onsi/ginkgo/v2/internal/reporters
 github.com/onsi/ginkgo/v2/internal/testingtproxy
 github.com/onsi/ginkgo/v2/reporters
 github.com/onsi/ginkgo/v2/types
-# github.com/onsi/gomega v1.47.2
+# github.com/onsi/gomega v1.47.6
 ## explicit; go 1.26.7
 github.com/onsi/gomega
 github.com/onsi/gomega/format
